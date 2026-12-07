@@ -187,6 +187,9 @@ ChatGPTを利用してAWS CLIの設定方法やTerraformの実行手順、エラ
 
 ## 片付け
 
-- 片付けの状況：後で行う（宿題完了後）
+- 片付けの状況：済
 - `terraform destroy` の最後の行：
 - state 用のバケットの削除：
+  Versions: 10 件を削除しました。
+  DeleteMarkers: 5 件を削除しました。
+  バケット simplechat-tfstate-<ACCOUNT_ID>-us-east-1 を削除しました。
